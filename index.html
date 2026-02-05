@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mazda — Head of Training | Philosophy | Translation</title>
+  <meta name="description" content="Mazda — Head of Training in FMCG, philosophy researcher (DBA HR), translator, and podcast creator." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mazda — Head of Training | Philosophy | Translation" />
+  <meta property="og:description" content="Training leadership, philosophy research, translation, and podcast projects." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --bg:#0b0c10;
+      --panel:#10121a;
+      --text:#e9edf1;
+      --muted:#aab2bf;
+      --line:rgba(255,255,255,.10);
+      --accent:#7ee787;
+      --accent2:#78a9ff;
+      --shadow: 0 14px 40px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 1050px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1200px 700px at 10% 10%, rgba(126,231,135,.12), transparent 60%),
+                  radial-gradient(1000px 650px at 90% 15%, rgba(120,169,255,.13), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+
+    a{color:inherit; text-decoration:none}
+    a:hover{opacity:.9}
+    .container{max-width:var(--max); margin:0 auto; padding:0 22px}
+    .nav{
+      position:sticky; top:0; z-index:20;
+      backdrop-filter: blur(10px);
+      background: rgba(11,12,16,.65);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 0;
+      gap:16px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      font-weight:700; letter-spacing:.2px;
+    }
+    .dot{
+      width:10px; height:10px; border-radius:50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 4px rgba(126,231,135,.12);
+    }
+    .nav-links{
+      display:flex; gap:14px; flex-wrap:wrap;
+      font-size:14px; color:var(--muted);
+    }
+    .nav-links a{padding:8px 10px; border-radius:10px}
+    .nav-links a:hover{background: rgba(255,255,255,.06); color:var(--text)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:11px 14px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.06);
+      box-shadow: 0 10px 24px rgba(0,0,0,.18);
+      font-weight:600;
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, rgba(126,231,135,.95), rgba(120,169,255,.9));
+      color:#061019;
+    }
+    .btn.primary:hover{filter:saturate(1.05) brightness(1.02)}
+    .btn:hover{background: rgba(255,255,255,.10)}
+    .hero{
+      padding:54px 0 28px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.4fr .9fr;
+      gap:20px;
+      align-items:stretch;
+    }
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns: 1fr}
+    }
+    .card{
+      background: rgba(16,18,26,.82);
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .hero-main{padding:28px}
+    .kicker{
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      padding:8px 12px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.05);
+      color: var(--muted);
+      font-size:13px;
+      margin-bottom:14px;
+    }
+    h1{
+      margin:0 0 10px;
+      font-size: clamp(30px, 4vw, 46px);
+      line-height:1.12;
+      letter-spacing:-.4px;
+    }
+    .lead{
+      margin:0 0 16px;
+      color: var(--muted);
+      font-size: 16.5px;
+      max-width: 70ch;
+    }
+    .hero-actions{
+      display:flex; gap:12px; flex-wrap:wrap;
+      margin-top:18px;
+    }
+
+    .hero-side{padding:22px}
+    .side-title{margin:0 0 10px; font-size:15px; color:var(--muted)}
+    .list{
+      display:flex; flex-direction:column; gap:10px;
+      margin:0; padding:0; list-style:none;
+    }
+    .li{
+      display:flex; gap:12px; align-items:flex-start;
+      padding:12px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.03);
+    }
+    .pill{
+      font-size:12px;
+      color:#061019;
+      background: linear-gradient(135deg, rgba(126,231,135,.95), rgba(120,169,255,.9));
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:700;
+      white-space:nowrap;
+      margin-top:1px;
+    }
+    .li strong{display:block; font-size:14px}
+    .li span{display:block; font-size:13px; color:var(--muted); margin-top:2px}
+
+    section{padding:28px 0}
+    .section-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:14px;
+    }
+    h2{
+      margin:0;
+      font-size:22px;
+      letter-spacing:-.2px;
+    }
+    .hint{color:var(--muted); font-size:13px; margin:0}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+    }
+    .col-6{grid-column: span 6}
+    .col-4{grid-column: span 4}
+    .col-8{grid-column: span 8}
+    .col-12{grid-column: span 12}
+    @media (max-width: 920px){
+      .col-6,.col-4,.col-8{grid-column: span 12}
+    }
+
+    .panel{padding:18px}
+    .panel h3{margin:0 0 8px; font-size:16px}
+    .panel p{margin:0; color:var(--muted); font-size:14px}
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+    .chip{
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size:12.5px;
+    }
+
+    .timeline{display:flex; flex-direction:column; gap:12px}
+    .titem{
+      padding:14px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+    }
+    .titem .top{
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;
+      margin-bottom:6px;
+    }
+    .titem .role{font-weight:700}
+    .titem .meta{color:var(--muted); font-size:13px}
+    .titem .desc{color:var(--muted); font-size:14px; margin:0}
+
+    .cta{
+      padding:22px;
+      border-radius: var(--radius);
+      border:1px solid rgba(255,255,255,.12);
+      background: linear-gradient(135deg, rgba(126,231,135,.12), rgba(120,169,255,.10));
+      box-shadow: var(--shadow);
+      display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+    }
+    .cta strong{font-size:16px}
+    footer{
+      padding:28px 0 46px;
+      color: var(--muted);
+      font-size:13px;
+      border-top:1px solid var(--line);
+      margin-top:26px;
+    }
+    .small-links{display:flex; gap:12px; flex-wrap:wrap; margin-top:10px}
+    .small-links a{color:var(--muted)}
+    .small-links a:hover{color:var(--text)}
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size:12px;
+      border:1px solid rgba(255,255,255,.12);
+      border-bottom-width:2px;
+      padding:2px 6px;
+      border-radius:8px;
+      color:var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="dot" aria-hidden="true"></span>
+        <span>Mazda</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Training</a>
+        <a href="#research">Research</a>
+        <a href="#writing">Translation & Writing</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn primary" href="#contact">Let’s talk</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container hero">
+      <div class="hero-grid">
+        <section class="card hero-main" aria-label="Hero">
+          <div class="kicker">
+            <span class="kbd">Training</span>
+            <span class="kbd">Philosophy</span>
+            <span class="kbd">Translation</span>
+            <span class="kbd">Podcast</span>
+          </div>
+
+          <h1>Head of Training in FMCG.<br/>Philosophy researcher. Translator.</h1>
+
+          <p class="lead">
+            I design training systems that scale, study political theology and philosophy (DBA HR),
+            and translate/produce long-form work with an obsession for clarity and sources.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">See projects</a>
+            <a class="btn" href="#contact">Hire / collaborate</a>
+            <a class="btn" href="#" id="downloadCV">Download CV</a>
+          </div>
+
+          <p class="hint" style="margin-top:14px">
+            Tip: Replace the placeholders below; don’t keep generic claims without proof.
+          </p>
+        </section>
+
+        <aside class="card hero-side" aria-label="Highlights">
+          <p class="side-title">Highlights</p>
+          <ul class="list">
+            <li class="li">
+              <span class="pill">Now</span>
+              <div>
+                <strong>Head of Training</strong>
+                <span>Large FMCG org (30k+ employees) — capability systems, leadership, governance</span>
+              </div>
+            </li>
+            <li class="li">
+              <span class="pill">Study</span>
+              <div>
+                <strong>DBA (Strategic HR)</strong>
+                <span>Research at the intersection of philosophy, politics, and institutional practice</span>
+              </div>
+            </li>
+            <li class="li">
+              <span class="pill">Create</span>
+              <div>
+                <strong>Translation & Podcast</strong>
+                <span>Long-form translation + a narrative/analytical podcast with strict sourcing</span>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+
+    <div class="container">
+      <section id="about">
+        <div class="section-head">
+          <h2>About</h2>
+          <p class="hint">1 paragraph. No fluff. What you do, how you think, what you’re known for.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card panel col-8">
+            <h3>Positioning</h3>
+            <p>
+              I build training strategy and operations for complex organizations: competency architecture,
+              scalable learning journeys, governance, measurement, and leadership enablement. In parallel,
+              I research and write/translate in philosophy and political theology, and produce source-driven audio work.
+            </p>
+            <div class="chips">
+              <span class="chip">Training Strategy</span>
+              <span class="chip">Capability Building</span>
+              <span class="chip">Learning Ops</span>
+              <span class="chip">Curriculum Design</span>
+              <span class="chip">Measurement & ROI</span>
+              <span class="chip">Political Theology</span>
+              <span class="chip">Translation</span>
+            </div>
+          </div>
+
+          <div class="card panel col-4">
+            <h3>Quick facts</h3>
+            <p style="margin-bottom:10px">
+              Based in: <strong>Germany</strong><br/>
+              Languages: <strong>Persian / English</strong> (+ learning French & German for philosophy)
+            </p>
+            <p class="hint">
+              Replace with: awards, notable clients, publications, or hard metrics.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="section-head">
+          <h2>Training leadership</h2>
+          <p class="hint">Show outcomes. If you can’t quantify, you’re hiding.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card panel col-6">
+            <h3>What I deliver</h3>
+            <p>
+              End-to-end training systems: needs analysis → learning architecture → delivery governance →
+              capability measurement → continuous improvement. Built for scale, not slideware.
+            </p>
+            <div class="chips">
+              <span class="chip">Competency Models</span>
+              <span class="chip">Leadership Academies</span>
+              <span class="chip">Blended Programs</span>
+              <span class="chip">Train-the-Trainer</span>
+              <span class="chip">Policy & Governance</span>
+            </div>
+          </div>
+
+          <div class="card panel col-6">
+            <h3>Proof (replace with your numbers)</h3>
+            <p>
+              • Trained <strong>XX,XXX</strong> employees across <strong>X</strong> business units<br/>
+              • Reduced time-to-competence by <strong>XX%</strong> in role <strong>[name]</strong><br/>
+              • Improved compliance pass rate from <strong>X%</strong> to <strong>Y%</strong><br/>
+              • Built reporting dashboards in <strong>Power BI</strong> for learning analytics
+            </p>
+          </div>
+
+          <div class="card panel col-12">
+            <h3>Experience snapshot</h3>
+            <div class="timeline">
+              <div class="titem">
+                <div class="top">
+                  <div class="role">Head of Training — Large FMCG</div>
+                  <div class="meta">[Start Year] – Present</div>
+                </div>
+                <p class="desc">
+                  Owned training strategy & execution. Designed scalable curricula and governance. Led cross-functional stakeholders.
+                  <em>Replace this with concrete deliverables.</em>
+                </p>
+              </div>
+
+              <div class="titem">
+                <div class="top">
+                  <div class="role">Previous role — [Title]</div>
+                  <div class="meta">[Year] – [Year]</div>
+                </div>
+                <p class="desc">
+                  Built [program/system]. Delivered [metric]. Improved [business KPI].
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="research">
+        <div class="section-head">
+          <h2>Research</h2>
+          <p class="hint">List themes + 1–2 concrete outputs. Don’t cosplay “academic”.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card panel col-6">
+            <h3>Current themes</h3>
+            <p>
+              Political theology, modern critiques of liberalism, institutional legitimacy,
+              and philosophical frameworks that shape governance and responsibility.
+            </p>
+            <div class="chips">
+              <span class="chip">Taubes</span>
+              <span class="chip">Schmitt</span>
+              <span class="chip">Strauss</span>
+              <span class="chip">Hobbes</span>
+              <span class="chip">Bergson / Deleuze</span>
+            </div>
+          </div>
+
+          <div class="card panel col-6">
+            <h3>Selected outputs (replace)</h3>
+            <p>
+              • Article: <strong>[Title]</strong> — [Status: under review / submitted]<br/>
+              • Talk: <strong>[Title]</strong> — [Conference / date]<br/>
+              • Working paper: <strong>[Title]</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="writing">
+        <div class="section-head">
+          <h2>Translation & Writing</h2>
+          <p class="hint">Show what you translated. “Several novels” is vague and weak.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card panel col-6">
+            <h3>Translation</h3>
+            <p>
+              Long-form literary translation (novels) and philosophical work in progress.
+              I prioritize semantic accuracy, voice, and contextual fidelity over “pretty” rewriting.
+            </p>
+          </div>
+
+          <div class="card panel col-6">
+            <h3>Selected translations (replace)</h3>
+            <p>
+              • <strong>[Book Title]</strong> — [Author], [Year], [Publisher] <br/>
+              • <strong>[Book Title]</strong> — [Author], [Year], [Publisher] <br/>
+              • Philosophy book in progress: <strong>[Working Title]</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="podcast">
+        <div class="section-head">
+          <h2>Podcast</h2>
+          <p class="hint">One sentence: what it’s about, and why anyone should care.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card panel col-8">
+            <h3>Podcast name: [Replace]</h3>
+            <p>
+              Narrative + analysis on the posthuman world, built on strict sourcing and readable storytelling.
+              Episodes are structured, example-driven, and designed to be listened to—not skimmed.
+            </p>
+            <div class="chips">
+              <span class="chip">Source-first</span>
+              <span class="chip">Narrative</span>
+              <span class="chip">Analytical</span>
+              <span class="chip">No vague citations</span>
+            </div>
+          </div>
+
+          <div class="card panel col-4">
+            <h3>Listen</h3>
+            <p>
+              • Spotify: <a href="#" class="btn" style="margin-top:10px">Add link</a><br/>
+              • Apple Podcasts: <a href="#" class="btn" style="margin-top:10px">Add link</a><br/>
+              • RSS / Website: <a href="#" class="btn" style="margin-top:10px">Add link</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <p class="hint">Projects are credibility. Each needs: goal, what you built, result.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card panel col-4">
+            <h3>Project A — [Replace]</h3>
+            <p>
+              Built [thing]. For [audience]. Result: [metric].
+            </p>
+          </div>
+
+          <div class="card panel col-4">
+            <h3>Project B — [Replace]</h3>
+            <p>
+              Designed [system]. Reduced [pain] by [X%]. Deployed across [scope].
+            </p>
+          </div>
+
+          <div class="card panel col-4">
+            <h3>Project C — [Replace]</h3>
+            <p>
+              Produced [content]. Grew to [downloads/listeners]. Built a sourcing pipeline.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p class="hint">Make it stupid-easy to reach you.</p>
+        </div>
+
+        <div class="cta">
+          <div>
+            <strong>Want to collaborate or hire me?</strong><br/>
+            <span style="color:var(--muted)">Email is best. Add LinkedIn if you actually use it.</span>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap">
+            <a class="btn primary" href="mailto:your.email@example.com">Email me</a>
+            <a class="btn" href="#" aria-label="LinkedIn profile">LinkedIn</a>
+            <a class="btn" href="#" aria-label="Google Scholar profile">Scholar</a>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="container">
+          © <span id="year"></span> Mazda. Built with plain HTML/CSS (fast, portable, no bloat).
+          <div class="small-links">
+            <a href="#top">Back to top</a>
+            <a href="#" id="viewSource">View source tips</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    // tiny UX helpers
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Fake CV download button — replace with your PDF link once you have it.
+    document.getElementById("downloadCV").addEventListener("click", (e) => {
+      e.preventDefault();
+      alert("Replace this button with a real CV PDF link (e.g., /Mazda-CV.pdf).");
+    });
+
+    document.getElementById("viewSource").addEventListener("click", (e) => {
+      e.preventDefault();
+      alert(
+        "Ruthless tip: remove vague claims. Add numbers, titles, publishers, dates, and links. Then it works."
+      );
+    });
+  </script>
+</body>
+</html>
